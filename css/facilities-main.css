@@ -1,0 +1,326 @@
+/* Universal Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	letter-spacing: 0px;
+	--minContent: 1076;
+}
+
+
+
+/* frame-d */
+
+.frame-d {
+	margin: 98px 63px 0 63px;
+	display: flex;
+	align-items: flex-start;
+	gap: 27px;
+	background: linear-gradient(180deg, #c0b1b1 0%, #fff5f5 68%, #bab3b3 92%) top left / auto auto no-repeat;
+	padding: 78px 66px;
+	border-radius: 15px;
+	overflow: hidden;
+	--minContent: 970;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+
+
+/* column-c */
+
+.column-c {
+	box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	background-color: #000;
+	border-radius: 14px;
+	overflow: hidden;
+	--minContent: 96;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.column-ground-floor {
+	max-width: none;
+	flex-shrink: 0;
+	--minContent: 96;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+/* end column-c*/
+
+
+
+
+/* column-d */
+
+.column-d {
+	box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	background-color: #000;
+	border-radius: 14px;
+	overflow: hidden;
+	--minContent: 130;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.column-img {
+	box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+	flex-shrink: 0;
+	--minContent: 130;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+/* end column-d*/
+
+/* end frame-d*/
+
+
+.chosen-tag1 {
+	top: 174px; left: 50%; 
+	translate: -50% 0;
+	margin-left: -94px;
+	width: 128px;
+}
+
+.header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+	gap: 13px;
+	font-size: 64px;
+	background-color: #0b1a40;
+	padding: 20px 24px 21px 24px;
+	--minContent: 1076;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.header-hyt-global {
+	margin-top: 21px;
+	width: 100%;
+	max-width: 862px;
+	flex-shrink: 0;
+	background: linear-gradient(180deg, #c0b1b1 0%, #fff5f5 68%, #bab3b3 92%) top left / auto auto no-repeat;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	--minContent: 862;
+	--hSizing: FIXED;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.component1 {
+	position: relative; z-index: 1;
+	height: 64px;
+	flex-shrink: 0;
+	color: #036;
+	--min-font-size: 18; --max-font-size: 24; font-size: var(--interpolate);
+	letter-spacing: -0.95px;
+	background-color: rgba(128, 128, 128, 0.2);
+	--minContent: 0;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-home3 {
+	position: absolute; top: 17px; left: 20%; 
+	width: 5%;
+	--minContent: 68;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-contact-us2 {
+	position: absolute; top: 17px; right: 13%; 
+	width: 9%;
+	--minContent: 123;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-news2 {
+	position: absolute; top: 17px; right: 34%; 
+	width: 5%;
+	--minContent: 62;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-benefits2 {
+	position: absolute; top: 17px; right: 42%; 
+	width: 7%;
+	--minContent: 94;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-facilities {
+	position: absolute; top: 17px; left: 40%; 
+	width: 7%;
+	background: linear-gradient(180deg, #c0b1b1 0%, #fff5f5 68%, #bab3b3 92%) top left / auto auto no-repeat;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	--minContent: 102;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-programs {
+	position: absolute; top: 17px; left: 28%; 
+	width: 8%;
+	--minContent: 106;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-home4 {
+	position: absolute; top: 17px; left: 20%; 
+	width: 5%;
+	--minContent: 68;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.frame1 .col1 .column-ground-floor {
+	margin-right: -96px; margin-top: -22px; margin-bottom: -23px;
+}
+
+.frame1 .col2 {
+	margin-top: 1px;
+}
+
+.frame1 .col2 .column-ground-floor {
+	margin: -141px -4px -49px -5px;
+}
+
+.frame1 .col3 {
+	aspect-ratio: 200 / 503;
+}
+
+.frame1 .col3 .column-ground-floor {
+	margin-top: -16px; margin-bottom: -17px;
+	max-width: unset;
+}
+
+.frame1 .col4 .column-img {
+	margin-top: -39px; margin-bottom: -40px;
+}
+
+.frame1 .col5 .column-img {
+	margin: -52px -13px -53px -14px;
+	max-width: none;
+}
+
+.footer1 {
+	margin-left: -5px; margin-top: 98px;
+}
+
+.footer1 .meteor-icons-mobile1 {
+	left: 608px; 
+}
+
+.footer1 .row1 {
+	left: 603px; 
+}
+
+
+
+/** breakpoints (margin / paddings) **/
+
+@media screen and (max-width: 1024px) {
+	.frame-d {
+		padding-inline: var(--margin-md);
+		margin-inline: var(--margin-md);
+	}
+	.header {
+		padding-inline: var(--margin-sm);
+	}
+}
+
+@media screen and (max-width: 576px) {
+	.frame-d {
+		padding-inline: var(--margin-sm);
+		margin-inline: var(--margin-sm);
+	}
+}
+
+
+
+/* container queries (flex rows) */
+
+@container body (width < 968px) {
+	.frame-d {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 83px;
+	}
+	.frame-d > * {
+		margin-top: unset !important;
+	}
+	.frame-d > .col1 {
+		width: 100%;
+	}
+	.frame-d > .col2 {
+		width: 100%;
+	}
+	.frame-d > .col3 {
+		width: 100%;
+	}
+	.frame-d > .col4 {
+		width: 100%;
+	}
+	.frame-d > .col5 {
+		width: 100%;
+	}
+}
+
+@container body (width < 1074px) {
+	.header {
+		flex-direction: column;
+		align-items: center;
+		gap: 17px;
+	}
+	.header > * {
+		margin-left: unset !important; margin-right: unset !important; margin-top: unset !important;
+	}
+}

@@ -1,0 +1,635 @@
+
+/* Universal Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+:root {
+	/* color variables */
+	--labels-primary: #000;
+	--dark-blue: #0b1a40;
+	--primary: rgba(114, 15, 37, 0.9);
+	--orange-primary: #f3781f;
+
+	/* responsive margins / paddings */
+	--margin-sm: 16px;
+	--margin-md: 32px;
+}
+
+* {
+	--min-screen-size: 430;
+	--max-screen-size: 1366;
+	--interpolate-diff: calc(var(--max-font-size) - var(--min-font-size));
+	--interpolate: clamp(calc(var(--min-font-size) * 1px), calc((var(--min-font-size) * 1px) + var(--interpolate-diff) * ((100vw - calc(var(--min-screen-size) * 1px)) / (var(--max-screen-size) - var(--min-screen-size)))), calc(var(--max-font-size) * 1px));
+}
+
+html {
+	height: 100%;
+	font-size: 16px;
+}
+
+body {
+	container: body / inline-size;
+	position: relative;
+	min-height: 100%;
+	display: flex;
+	flex-direction: column;
+	font-family: 'Lora';
+	font-weight: 600;
+	line-height: normal;
+	background-color: #fff;
+	overflow: auto;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: STRETCH;
+}
+
+
+
+/* text utility classes */
+
+.subtitle {
+	--min-font-size: 18; --max-font-size: 24; font-size: var(--interpolate);
+	font-family: 'Lora';
+	font-weight: 600;
+	line-height: normal;
+	letter-spacing: 0px;
+}
+
+.text2 {
+	--min-font-size: 16; --max-font-size: 20; font-size: var(--interpolate);
+	font-family: 'Nunito Sans';
+	font-weight: 300;
+	letter-spacing: -0.79px;
+}
+
+.text1 {
+	font-size: 24px;
+	font-family: 'Lora';
+	font-weight: 600;
+	line-height: normal;
+	letter-spacing: -0.95px;
+}
+
+.text3 {
+	--min-font-size: 35; --max-font-size: 50; font-size: var(--interpolate);
+	letter-spacing: -1.98px;
+}
+
+.bold {
+	font-size: 30px;
+	font-weight: 600;
+	letter-spacing: -1.19px;
+}
+
+.sub-text {
+	font-weight: 400;
+}
+
+.bold3 {
+	font-size: 12px;
+	font-style: italic;
+	font-weight: 600;
+	letter-spacing: -0.48px;
+}
+
+.bold2 {
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: -0.48px;
+}
+
+
+
+/* ui objects utility classes */
+
+.input {
+	border-radius: 14px;
+}
+
+.card3 {
+	border-radius: 15px;
+}
+
+.card1 {
+	box-shadow: inset 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+	background-position: top left;
+	background-size: auto auto;
+	background-repeat: no-repeat;
+}
+
+.card6 {
+	display: flex;
+	flex-direction: column;
+	background-position: top left;
+	background-size: auto auto;
+	background-repeat: no-repeat;
+	padding: 0 16px 32px 15px;
+	border-radius: 24px;
+}
+
+.group {
+	width: 43%; height: 0;
+	border-top: 2px solid #fff;
+	border-radius: 2px;
+}
+
+.card-white {
+	box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+	display: flex;
+	flex-direction: column;
+	background-color: #fff;
+	border-radius: 14px;
+	overflow: hidden;
+}
+
+.card2 {
+	width: 9%;
+	background-color: var(--dark-blue);
+	border-radius: 10px;
+}
+
+.card4 {
+	box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+	display: flex;
+	flex-direction: column;
+	background-position: top left;
+	background-size: auto auto;
+	background-repeat: no-repeat;
+	padding: 0 16px 32px 15px;
+	border-radius: 24px;
+}
+
+.card5 {
+	display: flex;
+	flex-direction: column;
+	background-position: top left;
+	background-size: auto auto;
+	background-repeat: no-repeat;
+	border-radius: 14px;
+	overflow: hidden;
+}
+
+
+
+/* button hover utility classes */
+
+.hover-bright:hover {
+	filter: brightness(1.2);
+}
+
+.hyt-a {
+	margin-left: 31px;
+	width: 122px;
+	flex-shrink: 0;
+	--minContent: 153;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+
+
+/* row */
+
+.row {
+	position: absolute; top: 276px; 
+	display: flex;
+	align-items: flex-start;
+	gap: 6px;
+	--minContent: 159;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.row-graphic {
+	margin-top: 2px;
+	width: 13px; height: 13px;
+	flex-shrink: 0;
+	--minContent: 13;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.row-text {
+	width: 141px;
+	flex-shrink: 0;
+	--minContent: 141;
+	--hSizing: FIXED;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+/* end row*/
+
+
+
+
+/* footer */
+
+.footer {
+	position: relative;
+	height: 294px;
+	flex-shrink: 0;
+	color: #fff;
+	font-size: 12px;
+	text-align: center;
+	background-color: var(--dark-blue);
+	--minContent: -5;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.footer-group1 {
+	position: absolute; top: 125px; left: 1045px; 
+	width: 25px; height: 22px;
+	--minContent: 25;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-graphic1 {
+	position: absolute; top: 28%; right: 22%; 
+	width: 2%;
+	--minContent: 15;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+
+.footer-hyt {
+	position: absolute; top: 54px; left: 50%; 
+	translate: -50% 0;
+	margin-left: -548px;
+	width: 186px;
+	--minContent: -362;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: CENTER;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-55-natividad {
+	position: absolute; top: 99px; left: 290px; right: 859px; 
+	text-align: left;
+	--minContent: 222;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.footer-vaadin-phone {
+	position: absolute; top: 144px; left: 605px; 
+	width: 24px;
+	aspect-ratio: 1 / 1;
+	--minContent: 24;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-group2 {
+	position: absolute; top: 167px; left: 1046px; 
+	width: 20px; height: 19px;
+	--minContent: 20;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-graphic2 {
+	position: absolute; bottom: 27%; left: 44%; 
+	width: 2%;
+	--minContent: 15;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+
+.footer-subtitle-social-media {
+	position: absolute; top: 36px; left: 1041px; 
+	--minContent: 144;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-hyt1 {
+	position: absolute; top: 88px; left: 1075px; 
+	--minContent: 136;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-plus {
+	position: absolute; top: 99px; left: 644px; 
+	--minContent: 94;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text {
+	position: absolute; top: 146px; left: 644px; 
+	--minContent: 49;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-hytg {
+	position: absolute; top: 198px; left: 644px; 
+	--minContent: 122;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-hyt2 {
+	position: absolute; top: 128px; left: 1071px; 
+	--minContent: 143;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-hyt3 {
+	position: absolute; top: 167px; left: 1071px; 
+	--minContent: 143;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-linked-in {
+	position: absolute; top: 208px; left: 1075px; 
+	--minContent: 51;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-subtitle-contact-us {
+	position: absolute; top: 36px; left: 50%; 
+	translate: -50% 0;
+	margin-left: -14px;
+	width: max-content;
+	--minContent: 109;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: CENTER;
+	--pConstraintVertical: MIN;
+}
+
+.footer-graphic3 {
+	position: absolute; bottom: 23%; right: 22%; 
+	width: 2%;
+	--minContent: 14;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+
+.footer-subtitle-hyt-global {
+	position: absolute; top: 36px; left: 227px; 
+	--minContent: 290;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-graphic4 {
+	position: absolute; top: 35%; left: 19%; 
+	width: 1%;
+	--minContent: 12;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+/* end footer*/
+
+
+
+
+/* meteor-icons-mobile */
+
+.meteor-icons-mobile {
+	position: absolute; top: 95px; 
+	width: 18px; height: 24px;
+	border: 2px solid #fff;
+	border-radius: 3px;
+	--minContent: 18;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.meteor-icons-mobile-line {
+	position: absolute; bottom: 20%; left: 29%; 
+	--minContent: 4;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+/* end meteor-icons-mobile*/
+
+
+.chosen-tag {
+	position: absolute;
+	width: 9%; height: 43px;
+	background-color: var(--dark-blue);
+	border-radius: 10px;
+	--minContent: 83;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.hyt-b {
+	width: 127px;
+	flex-shrink: 0;
+	--minContent: 127;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+
+
+/* component */
+
+.component {
+	position: relative; z-index: 1;
+	height: 64px;
+	flex-shrink: 0;
+	color: #036;
+	--min-font-size: 18; --max-font-size: 24; font-size: var(--interpolate);
+	letter-spacing: -0.95px;
+	background-color: rgba(128, 128, 128, 0.2);
+	--minContent: 0;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-home1 {
+	position: absolute; top: 17px; left: 18%; 
+	width: 5%;
+	--minContent: 69;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-contact-us {
+	position: absolute; top: 17px; right: 13%; 
+	width: 9%;
+	--minContent: 126;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-news {
+	position: absolute; top: 17px; right: 35%; 
+	width: 5%;
+	--minContent: 63;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-benefits {
+	position: absolute; top: 17px; left: 50%; 
+	width: 7%;
+	--minContent: 96;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-facilities {
+	position: absolute; top: 17px; left: 38%; 
+	width: 8%;
+	--minContent: 104;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-programs {
+	position: absolute; top: 17px; left: 27%; 
+	width: 8%;
+	background-position: top left;
+	background-size: auto auto;
+	background-repeat: no-repeat;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	--minContent: 108;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-home2 {
+	position: absolute; top: 17px; left: 18%; 
+	width: 5%;
+	--minContent: 69;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+/* end component*/
+
+
+.jdm {
+	margin: 0 -19px -18px -28px;
+	max-width: none;
+	flex-shrink: 0;
+	--minContent: 196;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+
+
+/* column-a */
+
+.column-a {
+	display: flex;
+	flex-direction: column;
+	background-color: #fff;
+	border-radius: 14px;
+	overflow: hidden;
+	--minContent: 188;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.column-jdm1 {
+	max-width: none;
+	flex-shrink: 0;
+	--minContent: 188;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+/* end column-a*/
+
+
+.img {
+	margin: -8px -23px -8px -22px;
+	max-width: none;
+	flex-shrink: 0;
+	--minContent: 197;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}

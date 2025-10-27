@@ -1,0 +1,801 @@
+/* Universal Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	position: unset;
+	--minContent: 1366;
+}
+
+
+
+/* partners */
+
+.partners {
+	position: relative; z-index: 2;
+	margin: 34px 3px 0 3px;
+	height: 319px;
+	flex-shrink: 0;
+	--minContent: 6;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.partners-group {
+	position: absolute; top: 17px; left: 0; 
+	width: calc(100% - 32px); height: 235px;
+	max-width: 1360px;
+	background-color: rgba(108, 208, 255, 0.4);
+	--minContent: 220;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+}
+
+.partners-luxlogo {
+	position: absolute; top: 15px; right: 139px; 
+	width: 220px;
+	--minContent: 220;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MAX;
+	--pConstraintVertical: MIN;
+}
+
+.partners-hytlogo {
+	position: absolute; top: 0; left: 50%; 
+	translate: -50% 0;
+	width: calc(100% - 32px);
+	max-width: 364px;
+	--minContent: 237;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: CENTER;
+	--pConstraintVertical: MIN;
+}
+
+.partners-levelup {
+	position: absolute; top: 17px; left: 117px; 
+	width: 302px;
+	--minContent: 302;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+/* end partners*/
+
+
+.header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+	gap: 13px;
+	font-size: 64px;
+	font-family: 'Lora';
+	font-weight: 600;
+	letter-spacing: 0px;
+	background-color: #0b1a40;
+	padding: 20px 24px 21px 24px;
+	--minContent: 1076;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.header-hyt-global {
+	margin-top: 21px;
+	width: 100%;
+	max-width: 862px;
+	flex-shrink: 0;
+	background-image: linear-gradient(180deg, #c0b1b1 0%, #fff5f5 68%, #bab3b3 92%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	--minContent: 862;
+	--hSizing: FIXED;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.frame1 {
+	position: relative;
+	box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+	margin-top: 64px;
+	align-self: end;
+	background-color: var(--dark-blue);
+	padding: 34px 76px 54px 128px;
+	border-bottom-left-radius: 200px;
+	overflow: hidden;
+	--minContent: 662;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MAX;
+	--pConstraintVertical: MIN;
+}
+
+.ground-floor {
+	position: absolute; top: -96px; left: -68px; 
+	width: calc(100% - -136px);
+	max-width: 722px;
+	--minContent: 469;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.hyt1 {
+	position: relative; z-index: 1;
+	margin-left: auto;
+	width: 100%;
+	max-width: 458px;
+	--minContent: 298;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MAX;
+	--pConstraintVertical: MIN;
+}
+
+.component1 {
+	position: relative; z-index: 2;
+	margin-top: -610px;
+	height: 64px;
+	flex-shrink: 0;
+	color: #036;
+	--min-font-size: 18; --max-font-size: 24; font-size: var(--interpolate);
+	font-family: 'Lora';
+	font-weight: 600;
+	letter-spacing: -0.95px;
+	background-color: rgba(128, 128, 128, 0.2);
+	--minContent: 0;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-home3 {
+	position: absolute; top: 17px; left: 20%; 
+	width: 5%;
+	--minContent: 68;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-contact-us2 {
+	position: absolute; top: 17px; right: 13%; 
+	width: 9%;
+	--minContent: 123;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-news2 {
+	position: absolute; top: 17px; right: 34%; 
+	width: 5%;
+	--minContent: 62;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-benefits2 {
+	position: absolute; top: 17px; right: 42%; 
+	width: 7%;
+	--minContent: 94;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-facilities2 {
+	position: absolute; top: 17px; left: 40%; 
+	width: 7%;
+	--minContent: 102;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-subtitle-programs {
+	position: absolute; top: 17px; left: 28%; 
+	width: 8%;
+	text-align: center;
+	--minContent: 106;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.component-home {
+	position: absolute; top: 17px; left: 20%; 
+	width: 5%;
+	background: linear-gradient(180deg, #c0b1b1 0%, #fff5f5 8%, #bab3b3 75%) top left / auto auto no-repeat;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	--minContent: 68;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.chosen-tag1 {
+	margin-left: -750px; margin-top: -53px;
+	height: 43px;
+	flex-shrink: 0;
+	align-self: center;
+	--minContent: -667;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: MIN;
+}
+
+.title-start-your {
+	margin: 32px 752px 0 86px;
+	color: #000;
+	--min-font-size: 29; --max-font-size: 50; font-size: var(--interpolate);
+	font-family: 'Lora';
+	font-weight: 600;
+	letter-spacing: -1.98px;
+	--minContent: 1366;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.text-lorem-ipsum {
+	opacity: 0.9;
+	margin: 22px 782px 0 90px;
+	color: #000;
+	--min-font-size: 16; --max-font-size: 20; font-size: var(--interpolate);
+	font-family: 'Nunito';
+	font-weight: 400;
+	letter-spacing: -0.79px;
+	--minContent: 1366;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.btn-110-default {
+	box-shadow: 0px 4px 7px 0px rgba(0, 0, 0, 0.25);
+	margin-left: 93px; margin-top: 41px;
+	width: 215px;
+	display: flex;
+	justify-content: center;
+	align-self: start;
+	color: #fff;
+	font-size: 24px;
+	font-family: 'Nunito';
+	font-style: normal;
+	font-weight: 600;
+	letter-spacing: 0px;
+	text-align: center;
+	background-color: #0b1a40;
+	padding: 15px 9px;
+	border-radius: 12px;
+	overflow: hidden;
+	--minContent: 308;
+	--hSizing: FIXED;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.row2 {
+	margin: 120px 56px 0 57px;
+	display: flex;
+	align-items: flex-start;
+	gap: 53px;
+	color: #fff;
+	font-size: 20px;
+	font-family: 'Nunito';
+	letter-spacing: -0.79px;
+	--minContent: 1366;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+}
+
+
+
+/* card-a */
+
+.card-a {
+	container: card-a / inline-size;
+	box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+	opacity: 0.95;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	background-color: var(--dark-blue);
+	padding-bottom: 49px;
+	border-radius: 25px;
+	overflow: hidden;
+	--minContent: 600;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: CENTER;
+	--pConstraintVertical: MIN;
+}
+
+.card-card-benefits {
+	text-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.25);
+	font-size: 80px;
+	font-family: 'Lora';
+	font-weight: 600;
+	letter-spacing: -3.17px;
+	background: linear-gradient(180deg, #c0b1b1 0%, #fff5f5 68%, #bab3b3 92%) top left / auto auto no-repeat;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	--minContent: 483;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.card-row {
+	display: flex;
+	align-items: flex-start;
+	font-weight: 300;
+	--minContent: 483;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+}
+
+.card-text-comprehensive {
+	opacity: 0.9;
+	flex-grow: 1;
+	--minContent: 346;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.card-fluent-mdl2 {
+	flex-shrink: 0;
+	--minContent: 87;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.card-text-bottom1 {
+	font-weight: 400;
+	text-align: right;
+	--minContent: 483;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+/* end card-a*/
+
+
+.card-left {
+	gap: 5px;
+	padding-left: 44px;
+	padding-top: 42px;
+	padding-right: 73px;
+}
+
+.card-left .card-card-benefits {
+	margin-left: 73px; margin-right: 44px;
+}
+
+.card-left .card-row {
+	margin-right: 2px; margin-top: 27px;
+	gap: 48px;
+}
+
+.card-left .card-fluent-mdl2 {
+	margin-top: 2px;
+	width: 87px;
+	aspect-ratio: 1 / 1;
+}
+
+.card-left .card-text-bottom1 {
+	margin-left: 29px;
+}
+
+.card-right {
+	margin-top: 2px;
+	gap: 3px;
+	padding-left: 49px;
+	padding-top: 43px;
+	padding-right: 13px;
+}
+
+.card-right .card-row {
+	margin-left: -33px; margin-top: 30px;
+	width: 100%;
+	max-width: 491px;
+	gap: 19px;
+	align-self: center;
+}
+
+.card-right .card-fluent-mdl2 {
+	margin-top: 5px;
+	width: 122px;
+	aspect-ratio: 7 / 8;
+}
+
+.card-right .card-text-bottom1 {
+	margin-left: 24px; margin-right: 60px;
+}
+
+.subtitle-partner-with {
+	text-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.5);
+	margin: 65px 24px 0 24px;
+	color: var(--labels-primary);
+	--min-font-size: 22; --max-font-size: 35; font-size: var(--interpolate);
+	font-family: 'Lora';
+	font-weight: 700;
+	letter-spacing: 0px;
+	text-align: center;
+	--minContent: 1366;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.footer1 {
+	position: relative;
+	margin-left: -5px; margin-top: -64px;
+	height: 294px;
+	flex-shrink: 0;
+	color: #fff;
+	font-size: 12px;
+	font-family: 'Nunito';
+	font-weight: 600;
+	letter-spacing: 0px;
+	text-align: center;
+	background-color: var(--dark-blue);
+	--minContent: -5;
+	--hSizing: FILL;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.footer-group3 {
+	position: absolute; top: 125px; left: 1045px; 
+	width: 25px; height: 22px;
+	--minContent: 25;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-graphic5 {
+	position: absolute; top: 28%; right: 22%; 
+	width: 2%;
+	--minContent: 15;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+
+.footer-hyt2 {
+	position: absolute; top: 54px; left: 50%; 
+	translate: -50% 0;
+	margin-left: -548px;
+	width: 186px;
+	--minContent: -362;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: CENTER;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-55-natividad2 {
+	position: absolute; top: 99px; left: 290px; right: 887px; 
+	letter-spacing: -0.48px;
+	text-align: left;
+	--minContent: 194;
+	--hSizing: FILL;
+	--vSizing: HUG;
+	--pConstraintHorizontal: STRETCH;
+	--pConstraintVertical: MIN;
+}
+
+.footer-vaadin-phone2 {
+	position: absolute; top: 144px; left: 605px; 
+	width: 24px;
+	aspect-ratio: 1 / 1;
+	--minContent: 24;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-meteor-icons {
+	position: absolute; top: 95px; left: 608px; 
+	width: 18px; height: 24px;
+	border: 2px solid #fff;
+	border-radius: 3px;
+	--minContent: 18;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-line {
+	position: absolute; bottom: 20%; left: 29%; 
+	--minContent: 4;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+
+.footer-group4 {
+	position: absolute; top: 167px; left: 1046px; 
+	width: 20px; height: 19px;
+	--minContent: 20;
+	--hSizing: FIXED;
+	--vSizing: FIXED;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-graphic6 {
+	position: absolute; bottom: 27%; left: 44%; 
+	width: 2%;
+	--minContent: 15;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+
+.footer-subtitle-social-media2 {
+	position: absolute; top: 36px; left: 1041px; 
+	--minContent: 144;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-hyt4 {
+	position: absolute; top: 88px; left: 1077px; 
+	--minContent: 132;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-plus2 {
+	position: absolute; top: 99px; left: 639px; 
+	--minContent: 104;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text2 {
+	position: absolute; top: 146px; left: 645px; 
+	--minContent: 47;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-hytg2 {
+	position: absolute; top: 198px; left: 646px; 
+	--minContent: 118;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-hyt5 {
+	position: absolute; top: 128px; left: 1073px; 
+	--minContent: 138;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-hyt6 {
+	position: absolute; top: 167px; left: 1073px; 
+	--minContent: 138;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-text-linked-in2 {
+	position: absolute; top: 208px; left: 1077px; 
+	--minContent: 47;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-subtitle-contact-us2 {
+	position: absolute; top: 36px; left: 50%; 
+	translate: -50% 0;
+	margin-left: -14px;
+	width: max-content;
+	--minContent: 109;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: CENTER;
+	--pConstraintVertical: MIN;
+}
+
+.footer-graphic7 {
+	position: absolute; bottom: 23%; right: 22%; 
+	width: 2%;
+	--minContent: 14;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+
+.footer-subtitle-hyt-global2 {
+	position: absolute; top: 36px; left: 227px; 
+	--minContent: 290;
+	--hSizing: HUG;
+	--vSizing: HUG;
+	--pConstraintHorizontal: MIN;
+	--pConstraintVertical: MIN;
+}
+
+.footer-graphic8 {
+	position: absolute; top: 37%; left: 19%; 
+	width: 1%;
+	--minContent: 12;
+	--hSizing: FILL;
+	--vSizing: FILL;
+	--pConstraintHorizontal: SCALE;
+	--pConstraintVertical: SCALE;
+}
+
+.row3 {
+	left: 603px; 
+	font-family: 'Lora';
+}
+
+
+
+/** breakpoints (margin / paddings) **/
+
+@media screen and (max-width: 1280px) {
+	.header {
+		padding-inline: var(--margin-sm);
+	}
+	.frame1 {
+		padding-inline: var(--margin-md);
+	}
+	.title-start-your {
+		margin-inline: var(--margin-md);
+	}
+	.text-lorem-ipsum {
+		margin-inline: var(--margin-md);
+	}
+	.row2 {
+		margin-inline: var(--margin-md);
+	}
+	.card-left {
+		padding-inline: var(--margin-md);
+	}
+	.card-left .card-card-benefits {
+		margin-inline: 0;
+	}
+	.card-left .card-text-bottom1 {
+		margin-inline: 0;
+	}
+	.card-right {
+		padding-inline: var(--margin-sm);
+	}
+	.card-right .card-text-bottom1 {
+		margin-inline: 0;
+	}
+	.subtitle-partner-with {
+		margin-inline: var(--margin-sm);
+	}
+}
+
+@media screen and (max-width: 576px) {
+	.frame1 {
+		padding-inline: var(--margin-sm);
+	}
+	.title-start-your {
+		margin-inline: var(--margin-sm);
+	}
+	.text-lorem-ipsum {
+		margin-inline: var(--margin-sm);
+	}
+	.row2 {
+		margin-inline: var(--margin-sm);
+	}
+	.card-left {
+		padding-inline: var(--margin-sm);
+	}
+}
+
+
+
+/* container queries (flex rows) */
+
+@container body (width < 1074px) {
+	.header {
+		flex-direction: column;
+		align-items: center;
+		gap: 17px;
+	}
+	.header > * {
+		margin-left: unset !important; margin-right: unset !important; margin-top: unset !important;
+	}
+}
+
+@container body (width < 1365px) {
+	.row2 {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 66px;
+	}
+	.row2 > * {
+		margin-top: unset !important;
+	}
+	.row2 > .card-left {
+		width: 100%;
+	}
+	.row2 > .card-right {
+		width: 100%;
+	}
+}
+
+@container card-a (width < 482px) {
+	.card-row {
+		flex-direction: column;
+		align-items: center;
+		gap: 22px;
+	}
+	.card-row > * {
+		margin-top: unset !important;
+		text-align: center;
+	}
+	.card-row > .card-text-comprehensive {
+		width: 100%;
+	}
+}
